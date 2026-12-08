@@ -241,7 +241,7 @@ export const portfolioConfig = {
       year: "2026",
       image: "/assets/profile/video-creator.jpg",
       github: "https://github.com/PrashantRanjan-2006/Snake-game",
-      live: "https://snake-game-seven-rho.vercel.app",
+      live: "https://snakegame11-mocha.vercel.app",
       demoVideo: "",
       summary:
         "A Python implementation of the classic Snake game, focused on interactive gameplay and core programming logic.",
