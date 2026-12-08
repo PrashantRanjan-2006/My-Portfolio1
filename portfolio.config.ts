@@ -184,7 +184,7 @@ export const portfolioConfig = {
       year: "2025",
       image: "/assets/profile/nature-cover.jpg",
       github: "https://github.com/PrashantRanjan-2006/Health-care-system",
-      live: "https://health-care-system-inky-mu.vercel.app",
+      live: "https://health-care-system-six.vercel.app",
       demoVideo: "",
       summary:
         "A healthcare platform connecting patients with nearby practitioners and medical facilities through geolocation search, provider listings, appointment tracking, and real-time mapping.",
